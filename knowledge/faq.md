@@ -10,7 +10,7 @@ COD dan layanan antar-jemput unit hanya berlaku untuk area dalam kota.
 
 ## Berapa lama proses servis?
 - **Kerusakan ringan** (ganti LCD, baterai, konektor cas, tombol, speaker, mic): umumnya bisa ditunggu, sekitar 30 menit selama stok sparepart tersedia.
-- **Kerusakan software** (lupa pola/sandi, bootloop, stuck logo, akun terkunci, frp)
+- **Kerusakan software** (lupa pola/sandi, bootloop, stuck logo, akun terkunci, frp): estimasi dikonfirmasi setelah unit dicek.
 - **Kerusakan berat / mesin** (mati total, IC, jalur konslet, kena air): butuh pengecekan lebih lanjut, estimasi 1–3 hari kerja.
 
 ## Berapa biaya servisnya?

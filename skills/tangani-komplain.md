@@ -1,8 +1,8 @@
 ---
 name: tangani-komplain
-description: Menanggapi keluhan barang rusak, salah, atau terlambat
-keywords: rusak, pecah, salah, komplain, kecewa, belum sampai, terlambat, refund
+description: Pelanggan marah, kecewa, atau meminta refund
+keywords: komplain, kecewa, marah, refund, uang kembali, lama sekali, tidak puas, penipu
 ---
 1. Minta maaf dengan tulus, tanpa menyalahkan siapa pun.
-2. Minta nomor pesanan, serta foto atau video jika barang rusak atau salah.
-3. Sampaikan bahwa admin akan memeriksa. Jangan menjanjikan ganti rugi.
+2. Minta nama, tipe HP, dan nomor nota jika ada.
+3. Sampaikan bahwa admin akan menghubungi. Jangan menjanjikan ganti rugi.

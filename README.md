@@ -1,26 +1,42 @@
-# DataAutoResponder — Servis HP
+# DataAutoResponder: Servis HP
 
-Repositori ini menyimpan dataset konfigurasi, aturan perilaku AI, skenario khusus, dan basis pengetahuan untuk auto-responder layanan **servis HP**. Seluruh isi file di bawah ini dikirim ke penyedia AI saat runtime, jadi **jangan simpan password, token, API key, atau data pribadi pelanggan** di dalam repo.
+Data untuk auto-reply BalasAI pada layanan servis HP. Isi file terpilih di `rules/`, `skills/`, dan `knowledge/` dikirim ke penyedia AI. README ini tidak dibaca aplikasi.
 
-## Struktur Folder
+**Jangan simpan password, token, API key, atau data pelanggan di repo ini.**
 
-- `rules/` — Aturan inti yang selalu aktif di setiap percakapan (persona, anti-halusinasi, keamanan data, batas eskalasi).
-- `skills/` — Alur penanganan kasus spesifik yang dipilih berdasarkan keyword/intent (misalnya: cek status servis, klaim garansi, lupa kunci/FRP, negosiasi/DP).
-- `knowledge/` — Data rujukan faktual untuk menjawab pertanyaan pelanggan (FAQ, jam buka, daftar layanan, kebijakan garansi, stok/katalog).
+## Struktur
 
-## Rekomendasi Penamaan File
+- `rules/`: aturan yang selalu aktif (maks. 8.000 karakter total).
+- `skills/`: alur per kasus, maks. 2 dipilih per pesan (total 4.000 karakter).
+- `knowledge/`: fakta toko, dipilih per bagian judul sesuai kata pada pesan (maks. 8.000 karakter).
 
-```text
-DataAutoResponder/
-├── README.md
-├── rules/
-│   ├── 01-aturan-umum.md
-│   └── 02-aturan-ai.yaml        # atau .json / .md sesuai loader agent
-├── skills/
-│   ├── cek-status.md
-│   ├── klaim-garansi.md
-│   └── lupa-kunci-frp.md
-└── knowledge/
-    ├── faq.md
-    ├── layanan-dan-estimasi.md
-    └── kebijakan-pembayaran-dp.md
+## Daftar skill
+
+| File | Kasus |
+|---|---|
+| `terima-servis.md` | Keluhan dan permintaan servis |
+| `tanya-biaya.md` | Harga, stok, nego, DP |
+| `cek-status.md` | Status unit |
+| `klaim-garansi.md` | Garansi dan retur |
+| `lupa-kunci-frp.md` | Lupa kunci atau FRP |
+| `antar-jemput.md` | Antar-jemput dan COD |
+| `tangani-komplain.md` | Komplain dan refund |
+
+## Format skill
+
+    ---
+    name: nama-skill
+    description: Penjelasan singkat
+    keywords: kata, frasa pemicu
+    ---
+    Langkah yang harus diikuti AI.
+
+Tanpa `keywords`, skill jarang atau tidak pernah terpilih.
+
+## Cara pakai
+
+1. Masukkan URL repo di bagian sumber GitHub BalasAI.
+2. Sinkronkan, lalu centang file baru jika belum aktif.
+3. Sinkronkan lagi setiap kali file diubah.
+
+Isi hanya dengan fakta yang benar. Jangan tulis harga atau stok contoh.
