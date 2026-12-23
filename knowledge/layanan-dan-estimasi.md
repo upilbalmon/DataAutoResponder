@@ -9,5 +9,3 @@ Estimasi 1 hari atau bisa ditunggu jika memungkinkan ( paling cepat 15 menit ) d
 ## Servis mesin: mati total, IC, jalur konslet, kena air
 Perlu pengecekan lanjut, estimasi 1-3 hari kerja.
 
-## Harga dan stok sparepart
-Daftar harga dan stok belum tersedia di sini. Admin mengonfirmasi sesuai tipe HP setelah tahu keluhannya.
