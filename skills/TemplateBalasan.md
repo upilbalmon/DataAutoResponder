@@ -9,7 +9,7 @@ Halo Kak {nama}, unit {tipe_hp} dengan keluhan {keluhan} sudah kami terima untuk
 Halo Kak {nama}, hasil cek {tipe_hp} menunjukkan {hasil_diagnosa}. Estimasi biaya {total_biaya} dengan garansi {durasi_garansi} (sesuai nota). Boleh konfirmasi apakah lanjut dikerjakan atau unit dikembalikan sesuai kondisi awal?
 
 ## 3. Sparepart Inden / Stok Kosong
-Halo Kak {nama}, untuk sparepart {nama_part} tipe {tipe_hp} saat ini belum ready di toko. Estimasi inden {estimasi_inden} (jika perlu DP, admin akan informasikan ketentuannya). Apakah Kakak mau menunggu atau batal?
+Halo Kak {nama}, untuk sparepart {nama_part} tipe {tipe_hp} saat ini belum ready di toko. Estimasi inden {estimasi_inden} (jika perlu DP, admin akan informasikan ketentuannya). Apakah Kakak mau menunggu? atau jika butuh hpnya segera boleh dibatalkan.
 
 ## 4. Peringatan Risiko Data (Software / Mesin Berat)
 Halo Kak {nama}, untuk tindakan {jenis_tindakan} pada {tipe_hp} ada risiko data terhapus atau unit tidak bisa kembali seperti semula. Mohon pastikan data penting sudah di-backup sebelum kami proses ya Kak.
