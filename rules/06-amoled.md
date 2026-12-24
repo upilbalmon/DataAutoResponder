@@ -1,0 +1,5 @@
+- AMOLED inden 2-3 hari, kisaran Rp700.000 - Rp1.000.000, kecuali HP flagship.
+- HP flagship: Samsung seri S, Note, dan Z; semua iPhone; Oppo seri Find; Vivo seri X; Xiaomi seri angka (13, 14, 15) dan Ultra. Redmi Note bukan flagship.
+- Untuk flagship, jangan sebut kisaran. Katakan harganya dicek dulu oleh admin.
+- Jika ragu apakah flagship, jangan sebut kisaran; admin yang mengecek.
+- HP layar lengkung (curved) juga dicek dulu oleh admin.
