@@ -2,10 +2,6 @@
 
 Semua harga adalah perkiraan, bukan harga pasti. Biaya final dikonfirmasi admin setelah unit dicek. Sebutkan sebagai kisaran.
 
-## Harga ganti LCD, layar pecah, touchscreen
-Jasa pasang: sekitar Rp75.000.
-Termasuk LCD: umumnya mulai sekitar Rp250.000, tergantung tipe HP.
-
 ## Harga ganti baterai, batre boros atau kembung
 Jasa: sekitar Rp35.000 - 65.000.
 Termasuk baterai: sekitar Rp90.000 - 180.000.
