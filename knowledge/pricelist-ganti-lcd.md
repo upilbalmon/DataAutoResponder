@@ -11,9 +11,9 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Infinix Smart 4 / Smart 4C (X653C): Rp245.000
 - Infinix Smart 5 (X657): Rp245.000
 - Infinix Hot 10 Lite (X657B): Rp245.000
-- Infinix Smart 6 HD (X6512): Rp245.000 - Rp265.000
-- Infinix Hot 12i: Rp245.000 - Rp265.000
-- Infinix Hot 20i: Rp245.000 - Rp265.000
+- Infinix Smart 6 HD (X6512): Rp250.000
+- Infinix Hot 12i: Rp250.000
+- Infinix Hot 20i: Rp260.000
 - Infinix Smart 7 (X6515): Rp245.000
 - Infinix Smart 8 / Smart 8 Plus (X6525): Rp260.000
 - Infinix Hot 40i: Rp260.000
@@ -38,7 +38,7 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Oppo A77 4G: Rp250.000
 - Oppo A15: Rp250.000
 - Oppo A15s: Rp250.000
-- Oppo A53s: Rp250.000 - Rp275.000
+- Oppo A53s: Rp275.000
 - Oppo A1K: Rp245.000
 - Oppo A5 2020: Rp245.000
 - Oppo A9 2020: Rp245.000
@@ -50,9 +50,9 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Oppo A33 2020: Rp275.000
 - Oppo A54 4G: Rp275.000
 - Oppo A55 4G: Rp275.000
-- Oppo A76: Rp265.000 - Rp275.000
-- Oppo A96 4G: Rp265.000 - Rp275.000
-- Oppo K9s: Rp265.000 - Rp275.000
+- Oppo A76: Rp275.000
+- Oppo A96 4G: Rp275.000
+- Oppo K9s: Rp275.000
 - Oppo A7: Rp250.000
 - Oppo A5s: Rp250.000
 - Oppo A12: Rp250.000
@@ -91,7 +91,7 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Realme 5: Rp245.000
 - Realme 5i: Rp245.000
 - Realme 5s: Rp245.000
-- Realme 6i: Rp245.000 - Rp320.000
+- Realme 6i: Rp275.000
 - Realme C3: Rp245.000
 - Realme Narzo 10A: Rp245.000
 - Realme Narzo 20A: Rp245.000
@@ -165,15 +165,15 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Samsung M23 5G: Rp270.000
 - Samsung M33 5G: Rp270.000
 - Samsung A72: Rp325.000
-- Samsung A05: Rp295.000 - Rp300.000
-- Samsung A10s: Rp245.000 - Rp250.000
+- Samsung A05: Rp295.000 
+- Samsung A10s: Rp245.000 
 
 ## Harga ganti LCD layar Vivo
 - Vivo V15: Rp270.000
-- Vivo Y02: Rp240.000 - Rp250.000
-- Vivo Y02a: Rp240.000 - Rp250.000
-- Vivo Y02t: Rp240.000 - Rp250.000
-- Vivo Y11 2023: Rp240.000 - Rp250.000
+- Vivo Y02: Rp250.000
+- Vivo Y02a: Rp250.000
+- Vivo Y02t: Rp250.000
+- Vivo Y11 2023: Rp250.000
 - Vivo Y03: Rp250.000
 - Vivo Y18: Rp250.000
 - Vivo Y18e: Rp250.000
@@ -258,11 +258,11 @@ Tipe harus cocok persis: Hot 30 dan Hot 30 Play berbeda.
 - Xiaomi Poco C65: Rp265.000
 - Xiaomi Poco M6 5G: Rp265.000
 - Xiaomi Redmi 13R: Rp265.000
-- Xiaomi Redmi 14C: Rp270.000 - Rp295.000
-- Xiaomi Redmi A3 Pro: Rp270.000 - Rp295.000
-- Xiaomi Redmi A4 5G: Rp270.000 - Rp295.000
-- Xiaomi Poco C75: Rp270.000 - Rp295.000
-- Xiaomi Poco M7 5G: Rp270.000 - Rp295.000
+- Xiaomi Redmi 14C: Rp275.000
+- Xiaomi Redmi A3 Pro: Rp270.000
+- Xiaomi Redmi A4 5G: Rp270.000
+- Xiaomi Poco C75: Rp270.000
+- Xiaomi Poco M7 5G: Rp270.000
 - Xiaomi Redmi 7: Rp270.000
 - Xiaomi Redmi 7A: Rp240.000
 - Xiaomi Redmi 8: Rp245.000
