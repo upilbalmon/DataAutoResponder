@@ -2,9 +2,86 @@
   "version": 1,
   "templates": [
     {
-      "id": "test",
-      "title": "test",
-      "reply": "Hali",
+      "id": "status-01",
+      "title": "Tanya Progres — Baru Diterima",
+      "reply": "Halo kak, HP-nya sudah kami terima dan sudah masuk antrean pengecekan ya kak 🙏",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-02",
+      "title": "Tanya Progres — Sedang Dicek",
+      "reply": "Saat ini HP kakak sedang dicek sama teknisi untuk memastikan penyebab rusaknya ya kak. Nanti kalau sudah ketemu, kami kabari estimasi biayanya dulu sebelum dikerjakan.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-03",
+      "title": "Tanya Progres — Menunggu Persetujuan",
+      "reply": "Kak, hasil ceknya sudah keluar. Kerusakannya di [bagian], estimasi biayanya [Rp ...] dengan pengerjaan sekitar [...]. Mau dilanjut diperbaiki kak?",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-04",
+      "title": "Tanya Progres — Sedang Dikerjakan",
+      "reply": "Sudah kak, HP-nya sudah disetujui dan sekarang sedang dikerjakan sama teknisi ya kak. Kami kabari lagi jika ada info penting ya kak.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-05",
+      "title": "Tanya Progres — Menunggu Sparepart",
+      "reply": "Kak, untuk HP kakak part-nya lagi kami pesankan ya, estimasi datang [hari/tanggal]. Begitu part datang langsung kami kerjakan.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-06",
+      "title": "Tanya Progres — Sedang QC",
+      "reply": "HP kakak sudah selesai diperbaiki kak, sekarang lagi tahap pengetesan akhir biar semua fungsinya normal sebelum diserahkan ke kakak ya.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-07",
+      "title": "Tanya Progres — Siap Diambil",
+      "reply": "Halo kak, kabar baik HP-nya sudah selesai dan sudah bisa diambil ya kak 😊 Silakan datang ke toko dengan membawa nota ini.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-08",
+      "title": "Edukasi Pelanggan — Proses Pengerjaan HP",
+      "reply": "Boleh kak, saya jelaskan prosesnya ya, biar kakak tidak penasaran dan tahu kenapa servis HP itu tidak bisa langsung ganti part saja 🙏\n\nServis HP yang benar itu ada alurnya kak, supaya HP kakak tidak salah vonis, tidak keluar biaya 2x, dan tidak balik rusak lagi:\n\n1. ANALISA — Dicari dulu sumber masalahnya, bukan cuma gejalanya.\nKenapa penting buat kakak: Misal HP restart sendiri, penyebabnya bisa baterai, bisa software, bisa mesin. Kalau langsung ganti baterai tanpa analisa, kakak sudah keluar biaya tapi HP tetap restart.\n\n2. PERSETUJUAN BIAYA — Setelah ketemu penyebabnya, kami kabari dulu biayanya.\nKenapa penting buat kakak: Kakak jadi tahu dulu mau lanjut atau tidak, tidak ada biaya tiba-tiba. Kalau kakak belum setuju, HP tidak kami apa-apakan.\n\n3. PENGERJAAN — Baru setelah kakak setuju, komponen yang rusak diganti / diperbaiki.\nKenapa penting buat kakak: Yang diganti hanya bagian yang memang rusak, bukan semua diganti. Jadi biayanya sesuai dengan yang sudah disepakati.\n\n4. PERAKITAN & PERAPIHAN — HP dipasang lagi sampai rapat, baut lengkap, lem rapi, dan dibersihkan sisa pengerjaannya.\nKenapa penting buat kakak: HP tidak goyang, tidak renggang, tombol dan backdoor tetap enak dipakai seperti semula.\n\n5. PENGETESAN — Sebelum diserahkan, HP dites dulu fungsinya: fungsi yang diperbaiki + fungsi lain yang ikut kebongkar.\nKenapa penting buat kakak: Biar kakak tidak bolak-balik ke toko. Kalau ada yang belum normal, ketahuan di sini, bukan ketahuan setelah sampai rumah.\n\nJadi intinya kak, yang paling butuh waktu itu tahap 1 (analisa) — karena di situ kami memastikan dulu biar tidak salah. Kalau sudah ketemu dan sudah disetujui, tahap 3 sampai 5 itu biasanya cepat.\n\nSaat ini HP kakak ada di tahap [isi tahap sekarang] ya kak. Kami kabari lagi jika ada info penting ya kak.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-09",
+      "title": "Analisa Lama — Penjelasan Kenapa Lama",
+      "reply": "Halo kak, saya jelaskan biar tidak salah paham ya 🙏\n\nSebenarnya kalau sudah ketemu rusaknya, pengerjaannya itu cepat kok kak. Bongkar, ganti, rakit, tes itu tidak lama.\n\nYang paling lama itu tahap analisanya kak. Karena teknisi harus memastikan dulu rusaknya di mana, biar tidak salah ganti part dan kakak tidak keluar biaya 2x.",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-10",
+      "title": "Analisa Lewat Deadline + Kasih Pilihan",
+      "reply": "Halo kak, saya update jujur ya untuk HP kakak 🙏\n\nHP kakak ini masih tahap analisa mendalam kak, karena kerusakannya belum ketemu titik pastinya.\n\nKalau kami paksakan langsung vonis sekarang, takutnya salah ganti part dan kakak malah rugi 2x, sudah bayar tapi HP tidak sembuh.\n\nJadi teknisi masih tes bertahap. Kami belum bisa pastikan kapan selesai, tapi jika ada titik terang, kami akan infokan.\n\nKakak mau tetap kami lanjutkan analisanya, atau mau ambil dulu HP-nya?",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-11",
+      "title": "Kalau Pelanggan Bilang 'Lama Banget'",
+      "reply": "Iya kak, mohon maaf ya kalau terasa lama. Tahap analisa ini memang paling butuh ketelitian, karena kalau terburu-buru nanti malah bisa balik rusak lagi. Biar sekali jadi dan kakak tidak bolak-balik ke toko 🙏",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    },
+    {
+      "id": "status-12",
+      "title": "Kendala Skill / Alat — Butuh Teknisi Khusus Mesin",
+      "reply": "Halo kak, update jujur untuk HP kakak ya 🙏\n\nHP kakak ini masuk kategori perbaikan mesin yang butuh penanganan khusus kak, jadi tidak bisa dikerjakan sembarangan.\n\nSaat ini sedang kami jadwalkan untuk ditangani sama teknisi khusus mesin, biar penanganannya tepat dan HP kakak tidak tambah parah.\n\nKami belum bisa pastikan tanggal selesainya, karena kami tidak mau asal vonis. Jika ada titik terang, kami akan infokan.",
       "enabled": false,
       "updatedAtMs": 1798386513062
     }
