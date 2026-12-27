@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "test",
+      "title": "test",
+      "reply": "Hali",
+      "enabled": false,
+      "updatedAtMs": 1798386513062
+    }
+  ]
+}
