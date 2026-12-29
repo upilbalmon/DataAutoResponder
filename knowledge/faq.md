@@ -1,9 +1,7 @@
 # Pertanyaan Umum
 
 ## Jam buka & lokasi
-Senin sampai Sabtu, pukul 08.30–21.00.
-Istirahat Siang: pukul 11.30–12.30
-Istirahat Sore: pukul 17.00–19.00
+Jam buka mengikuti jadwal operasional toko.
 lokasi : Candi Sendang Sari Banjaran Bangsri ( sebelah utara MI Mabadil Huda Banjaran )
 Google Map : https://maps.app.goo.gl/2VBeoELn9XFyeS7AA
 
